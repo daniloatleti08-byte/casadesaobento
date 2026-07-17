@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Work+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #FDFBF7;
+  --color-gold: #C5A059;
+  --color-terracotta: #D97D64;
+  --color-earth: #23140E; /* Darker brown for sidebar */
+  
+  --color-surface: #ffffff;
+  --color-surface-dim: #d9dadb;
+  --color-surface-variant: #e1e3e4;
+  
+  --color-on-surface: #191c1d;
+  --color-on-surface-variant: #44474a;
+  
+  --color-error: #ba1a1a;
+  
+  --font-display: "Source Serif 4", serif;
+  --font-body: "Atkinson Hyperlegible", sans-serif;
+  --font-label: "Work Sans", sans-serif;
+}
+
+@layer utilities {
+  .shadow-sacred {
+    box-shadow: 0px 4px 20px rgba(60, 53, 48, 0.05);
+  }
+}
+
+body {
+  background-color: var(--color-parchment);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+}

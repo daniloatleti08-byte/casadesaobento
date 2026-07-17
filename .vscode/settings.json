@@ -1,8 +1,7 @@
 {
   "deno.enable": false,
   "deno.enablePaths": [
-    "supabase",
-    "casadesaobento/supabase"
+    "supabase"
   ],
   "deno.unstable": true
 }
